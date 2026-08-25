@@ -1,0 +1,19 @@
+# Datasets (too large / data not code)
+*.parquet
+*.zip
+
+# Model artifacts
+*.safetensors
+*.bin
+backend/models/
+
+# Environments & secrets
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter / Colab
+.ipynb_checkpoints/

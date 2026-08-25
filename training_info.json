@@ -1,0 +1,14 @@
+{
+  "folder": "siglip2_ft_acc64p6_20260825-run1",
+  "model_id": "google/siglip2-large-patch16-256",
+  "best_val_accuracy": 0.6457,
+  "eval_metrics": {"eval_accuracy": 0.6457, "eval_f1_weighted": 0.6299, "eval_loss": 0.8533},
+  "epochs": 5,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "freeze_backbone": true,
+  "max_per_class": 0,
+  "train_rows": 717,
+  "val_rows": 127,
+  "classes": ["class_0", "class_1", "class_2"]
+}
